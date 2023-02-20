@@ -44,5 +44,7 @@ In diesem Beispiel habe ich den Port **80** von Solvis auf die **8080** konfigur
 
 ### Die Adresse in der App konfigurieren
 
+Jetzt kann man einfach den Servernamen aus **Ihre MyFRITZ!-Adresse** in der App eintragen, inklusive mit dem Port den man konfiguriert hat:
+
 <img width="296" alt="image" src="https://user-images.githubusercontent.com/774984/220111545-fd5cff66-e370-4df5-ac26-d08177e32442.png">
 

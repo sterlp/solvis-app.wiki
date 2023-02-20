@@ -9,6 +9,9 @@ Beide Lösung bauen darauf, dass der Internet Router aus dem Internet über eine
 Sollte eine FritzBox zum Einsatz kommen empfehle ich den eigenen Fritz Dienst der bereits kostenlos ist und direkt in der Fritzbox konfiguriert werden kann:
 https://avm.de/service/wissensdatenbank/dok/FRITZ-Box-7490/966_MyFRITZ-Konto-erstellen-und-in-FRITZ-Box-einrichten/
 
+Nach der Einrichtung kann die Internetadresse unter "Ihre MyFRITZ!-Adresse" eingesehen werden:
+
+![image](https://user-images.githubusercontent.com/774984/220104460-5d4d212a-9e13-4bdd-8c55-adaae121d8c5.png)
 
 
 ## VPN Konfiguration

@@ -38,9 +38,12 @@ Grundsätzlich kann man bei der Fritzbox über den Dropdown den Solvis aussuchen
 
 ### Zudem muss man den Port aussuchen
 
-In diesem Beispiel habe ich den Port **80** von Solvis auf die **8080** konfiguriert:
+Jetzt kann man in der Regel **Freigaben** hinzufügen, sprich Ports konfigureren die erreichbar sein sollen aus dem Internet. In diesem Beispiel habe ich den Port **80** von Solvis auf die **8080** konfiguriert:
 
 ![image](https://user-images.githubusercontent.com/774984/220110641-59d5948a-4260-4b40-a751-ec52f54f06ff.png)
+
+![image](https://user-images.githubusercontent.com/774984/220112663-1539effa-007d-46b6-af93-4fac5c69159c.png)
+
 
 ### Die Adresse in der App konfigurieren
 

@@ -3,6 +3,8 @@ Grundsätzlich ist die Solvis Web-App aus dem Internet nicht erreichbar, weswege
 1. VPN Konfiguration
 2. Solvis Control mit Portfreigabe und  ins Internet stellen
 
+  > Die VPN Konfiguration hat den Vorteil, dass man auch andere Dienste zuhause zugreifen kann wie Fritz Fon.
+
 ##  Immer notwendig
 
 
@@ -20,3 +22,27 @@ Nach der Einrichtung kann die Internetadresse unter "Ihre MyFRITZ!-Adresse" eing
 - [Fritz Box VPN](https://avm.de/service/wissensdatenbank/dok/FRITZ-Box-7530/49_IPSec-VPN-zur-FRITZ-Box-unter-Windows-einrichten/#:~:text=3%20VPN%2DEinstellungen%20in%20FRITZ!Box%20importieren&text=Klicken%20Sie%20im%20Men%C3%BC%20%22Internet,und%20dann%20auf%20%22Weiter%22.)
 - [Fritz Tutorial](https://avm.de/service/wissensdatenbank/dok/FRITZ-Box-7170/1060_VPN-zur-FRITZ-Box-unter-Android-einrichten/)
 - [Android VPN Einrichten](https://support.google.com/android/answer/9089766?hl=de#zippy=)
+
+
+## Server/Port-Freigabe
+
+Alternativ kann man am Internet Router nur eine Port-Freigabe machen. Damit kann man dan von außen über den Port auf die Solvis Control zugreifen:
+
+### Host aussuchen
+
+Grundsätzlich kann man bei der Fritzbox über den Dropdown den Solvis aussuchen. In selten Fällen muss man die IP manuell eingeben:
+
+  > Die IP hier nur als Beispiel begreifen, das ist die IP die man im Browser eingibt um auf die Solvis Web-App zuzugreifen
+
+![image](https://user-images.githubusercontent.com/774984/220110234-5747b0ff-682b-45a9-9f68-a0bed0ef656a.png)
+
+### Zudem muss man den Port aussuchen
+
+In diesem Beispiel habe ich den Port **80** von Solvis auf die **8080** konfiguriert:
+
+![image](https://user-images.githubusercontent.com/774984/220110641-59d5948a-4260-4b40-a751-ec52f54f06ff.png)
+
+### Die Adresse in der App konfigurieren
+
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/774984/220111545-fd5cff66-e370-4df5-ac26-d08177e32442.png">
+
